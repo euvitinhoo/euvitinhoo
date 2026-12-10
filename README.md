@@ -4,7 +4,9 @@
 
 ### 🚀 About Me  
 🔹 Junior Developer
+
 🔹 CEO of [NuxtPlugins](https://nuxtplugins.com)
+
 🔹 Focused on Java and TypeScript
 ---
 
